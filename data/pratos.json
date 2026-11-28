@@ -6,5 +6,13 @@
     "descricao": "",
     "preco": 5,
     "imagem": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600"
+  },
+  {
+    "id": 1795875530322,
+    "restauranteId": 1795746021074,
+    "nome": "x-burger",
+    "descricao": "O X-Burger q fala por si só",
+    "preco": 15,
+    "imagem": "https://lh3.googleusercontent.com/grass-cs/AABkmLckyW73ucoyiA_EBFPtJVaWtx1bEgrXulnaYGur-7TQ1k7UNUGBN6tvdPmvl08-qnQMUY8Ur2mmOEszmJA6unkxda-mRtyqPhQoSOKybM6kUMJwIl9P8THTO97H5CeOBfTrnCW4SRNmlDp5=w640-h640-n-k-no"
   }
 ]
