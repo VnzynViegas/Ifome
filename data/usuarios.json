@@ -10,11 +10,19 @@
     ]
   },
   {
-    "id": 1795789131935,
-    "nome": "João Silva",
-    "email": "seuemail@exemplo.com",
-    "senha": "Crie uma senha",
-    "endereco": "Rua, numero e Bairro",
+    "id": 1795790238831,
+    "nome": "Vinicius Oliveira",
+    "email": "vini1@gmail.com",
+    "senha": "12345678",
+    "endereco": "rua da paz",
+    "favoritos": []
+  },
+  {
+    "id": 1796159479278,
+    "nome": "camutanga",
+    "email": "a@gmail.com",
+    "senha": "a",
+    "endereco": "666",
     "favoritos": []
   }
 ]
